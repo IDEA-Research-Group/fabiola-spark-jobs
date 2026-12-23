@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper below.
+title: FABIOLA Spark jobs
+type: software
+authors:
+- family-names: Valencia-Parra
+  given-names: Álvaro
+- family-names: Varela-Vaca
+  given-names: Ángel Jesús
+- family-names: Parody
+  given-names: Luisa
+- family-names: Gómez-López
+  given-names: María Teresa
+repository-code: https://github.com/IDEA-Research-Group/fabiola-spark-jobs
+preferred-citation:
+  type: article
+  title: Unleashing Constraint Optimisation Problem solving in Big Data environments
+  authors:
+  - family-names: Valencia-Parra
+    given-names: Álvaro
+  - family-names: Varela-Vaca
+    given-names: Ángel Jesús
+  - family-names: Parody
+    given-names: Luisa
+  - family-names: Gómez-López
+    given-names: María Teresa
+  doi: 10.1016/j.jocs.2020.101180
+  journal: Journal of Computational Science
+  volume: 45
+  start: '101180'
+  year: 2020
+  month: 9
